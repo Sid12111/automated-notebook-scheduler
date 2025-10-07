@@ -1,0 +1,9 @@
+papermill>=2.4.0
+nbformat
+boto3
+awscli
+python-dateutil
+requests
+pandas
+scikit-learn
+matplotlib
